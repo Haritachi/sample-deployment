@@ -26,7 +26,7 @@
       <div class="container header-inner">
         <a class="brand" href="index.html">
           <span class="brand-mark">
-            <img src="assets/logo.png" alt="Shadow K9 logo" />
+            <img class = "brand-logo" src="assets/logo.png" alt="Shadow K9 logo" />
           </span>
           <span class="brand-text">Shadow<span class="text-brand"> K9</span></span>
         </a>
@@ -198,6 +198,101 @@
         </div>
       </div>
     </footer>
-    <script src="contact.js"></script>
-  </body>
+    <script>
+"use strict";
+
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.querySelector(".enquiry-form");
+
+  if (!form) {
+    console.error("Shadow K9: Contact form not found.");
+    return;
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    // Basic validation
+    if (!name) {
+      alert("Please enter your name.");
+      return;
+    }
+
+    if (!email) {
+      alert("Please enter your email address.");
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      alert("Please enter a valid email address.");
+      return;
+    }
+
+    if (!phone) {
+      alert("Please enter your phone number.");
+      return;
+    }
+
+    if (!service) {
+      alert("Please select a service.");
+      return;
+    }
+
+    if (!message) {
+      alert("Please enter your message.");
+      return;
+    }
+
+    // Prevent excessively large input
+    if (name.length > 80) {
+      alert("Name is too long.");
+      return;
+    }
+
+    if (phone.length > 20) {
+      alert("Phone number is too long.");
+      return;
+    }
+
+    if (message.length > 2000) {
+      alert("Please keep your message under 2000 characters.");
+      return;
+    }
+
+    const whatsappNumber = "919094941239";
+
+    const whatsappMessage =
+`Hello Shadow K9,
+
+I would like to make an enquiry.
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Service: ${service}
+
+Message:
+${message}
+
+Thank you.`;
+
+    const whatsappURL =
+      "https://wa.me/" +
+      whatsappNumber +
+      "?text=" +
+      encodeURIComponent(whatsappMessage);
+
+    // Open WhatsApp
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+  });
+});
+</script>
+
+</body>
 </html>
