@@ -1,0 +1,34 @@
+Shadow K9 — Image Source List
+==============================
+Save each image below into an "images/" folder next to the HTML files,
+using the exact filename shown, so the site's <img> references resolve.
+
+filename: hero-golden-retriever.jpg
+used on: index.html (hero)
+download: https://images.pexels.com/photos/13798829/pexels-photo-13798829.jpeg?auto=compress&cs=tinysrgb&w=1800
+
+filename: groomer-with-dog.jpg
+used on: index.html (about preview), about.html (hero, team - Maya Ellison)
+download: https://images.pexels.com/photos/28903891/pexels-photo-28903891.jpeg?auto=compress&cs=tinysrgb&w=1600
+
+filename: two-dogs-relaxing.jpg
+used on: index.html (testimonial - Priya Raman, gallery), about.html (team - Sofia Nunes)
+download: https://images.pexels.com/photos/11106141/pexels-photo-11106141.jpeg?auto=compress&cs=tinysrgb&w=1600
+
+filename: dog-grooming-salon.jpg
+used on: index.html (testimonial - Daniel Whitmore, gallery)
+download: https://images.pexels.com/photos/6571008/pexels-photo-6571008.jpeg?auto=compress&cs=tinysrgb&w=1200
+
+filename: trainer-with-dog.jpg
+used on: index.html (testimonial - Aisha Bello, gallery), about.html (team - Tom Rivera)
+download: https://images.pexels.com/photos/2409503/pexels-photo-2409503.jpeg?auto=compress&cs=tinysrgb&w=1600
+
+filename: dog-running-outdoors.jpg
+used on: contact.html (contact photo)
+download: https://images.pexels.com/photos/31026350/pexels-photo-31026350.jpeg?auto=compress&cs=tinysrgb&w=1600
+
+Notes:
+- All images are sourced from Pexels and are free to use.
+- Right-click each download link and "Save As", or open the link and
+  use the site's download button, then rename the file to match the
+  filename listed above.
